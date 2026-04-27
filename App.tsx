@@ -1,10 +1,15 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Image } from 'expo-image';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
+      <Image
+        source={{ uri: 'https://picsum.photos/200' }}
+        style={{ width: 200, height: 200 }}
+        contentFit="cover"
+      />
       <StatusBar style="auto" />
     </View>
   );
